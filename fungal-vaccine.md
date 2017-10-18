@@ -1,7 +1,8 @@
 ### EquivalentTo 
 
-### SubClassOf:‘vaccine’
-### SubClassOf: vaccine_immunization_against_microbe some ‘Fungi’
+### SubClassOf
+ * 'vaccine'
+ * vaccine_immunization_against_microbe some ‘Fungi’
 
 
 ### Annotation
