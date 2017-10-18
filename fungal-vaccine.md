@@ -2,7 +2,7 @@
 
 ### SubClassOf
  * 'vaccine'
- * vaccine_immunization_against_microbe some ‘Fungi’
+ * _vaccine_immunization_against_microbe_ **some** ‘Fungi’
 
 
 ### Annotation
