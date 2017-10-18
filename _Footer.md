@@ -13,17 +13,17 @@ Vaccine
 * [protozoan vaccine](https://github.com/e4ong1031/VO/wiki/protozoan-vaccine)
 * [viral vaccine](https://github.com/e4ong1031/VO/wiki/viral-vaccine)
 > 
-* conjugate vaccine
-* DNA vaccine
-* edible vaccine
-* inactivated vaccine
-* live attenuated vaccine
-* live virulent vaccine
-* recombinant vector vaccine
-* RNA vaccine
-* subunit vaccine
-* toxoid vaccine
-* whole organism vaccine
+* [conjugate vaccine](https://github.com/e4ong1031/VO/wiki/conjugate-vaccine)
+* [DNA vaccine](https://github.com/e4ong1031/VO/wiki/DNA-vaccine)
+* [edible vaccine](https://github.com/e4ong1031/VO/wiki/edible-vaccine)
+* [inactivated vaccine](https://github.com/e4ong1031/VO/wiki/inactivated-vaccine)
+* [live attenuated vaccine](https://github.com/e4ong1031/VO/wiki/[live-attenuated-vaccine)
+* [live virulent vaccine](https://github.com/e4ong1031/VO/wiki/live-virulent-vaccine)
+* [recombinant vector vaccine](https://github.com/e4ong1031/VO/wiki/recombinant-vector-vaccine)
+* [RNA vaccine](https://github.com/e4ong1031/VO/wiki/RNA-vaccine)
+* [subunit vaccine](https://github.com/e4ong1031/VO/wiki/subunit-vaccine)
+* [toxoid vaccine](https://github.com/e4ong1031/VO/wiki/toxoid-vaccine)
+* [whole organism vaccine](https://github.com/e4ong1031/VO/wiki/whole-organism-vaccine)
 >
 * cocktail vaccine
 * combination vaccine
