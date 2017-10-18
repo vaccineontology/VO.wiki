@@ -2,7 +2,7 @@
 
 ### SubClassOf
 * ‘vaccine’
-* vaccine_immunization_against_microbe some ‘Eukaryota’
+* _vaccine_immunization_against_microbe_ **some** ‘Eukaryota’
 
 ### Annotation
 
