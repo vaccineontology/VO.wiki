@@ -1,5 +1,5 @@
 Vaccine
-* allergy vaccine
+* [allergy vaccine](https://github.com/e4ong1031/VO/wiki/allergy-vaccine)
 * Alzheimer vaccine
 * cancer vaccine
 * contraceptive vaccine
