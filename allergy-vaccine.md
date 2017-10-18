@@ -1,2 +1,5 @@
-axioms
-annotations
+### EquivalentTo
+
+### SubClassOf
+
+### Annotation
