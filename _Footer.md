@@ -8,10 +8,10 @@ Vaccine
 * [prophylactic vaccine](https://github.com/e4ong1031/VO/wiki/prophylactic-vaccine)
 * [therapeutic vaccine](https://github.com/e4ong1031/VO/wiki/therapeutic-vaccine)
 > 
-* bacterial vaccine
-* fungal vaccine
-* protozoan vaccine
-* viral vaccine
+* [bacterial vaccine](https://github.com/e4ong1031/VO/wiki/bacterial-vaccine)
+* [fungal vaccine](https://github.com/e4ong1031/VO/wiki/fungal-vaccine)
+* [protozoan vaccine](https://github.com/e4ong1031/VO/wiki/protozoan-vaccine)
+* [viral vaccine](https://github.com/e4ong1031/VO/wiki/viral-vaccine)
 > 
 * conjugate vaccine
 * DNA vaccine
