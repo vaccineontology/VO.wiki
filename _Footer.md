@@ -1,0 +1,38 @@
+Vaccine
+* allergy vaccine
+* Alzheimer vaccine
+* cancer vaccine
+* contraceptive vaccine
+* marker vaccine
+* profertility vaccine
+* prophylactic vaccine
+* therapeutic vaccine
+> 
+* bacterial vaccine
+* fungal vaccine
+* protozoan vaccine
+* viral vaccine
+> 
+* conjugate vaccine
+* DNA vaccine
+* edible vaccine
+* inactivated vaccine
+* live attenuated vaccine
+* live virulent vaccine
+* recombinant vector vaccine
+* RNA vaccine
+* subunit vaccine
+* toxoid vaccine
+* whole organism vaccine
+>
+* cocktail vaccine
+* combination vaccine
+* prime-boost vaccine
+>
+* licensed vaccine
+* research vaccine
+* trial vaccine
+>
+* veterinary vaccine
+* human vaccine
+
