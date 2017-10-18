@@ -1,0 +1,6 @@
+### EquivalentTo
+
+### SubClassOf
+* ‘vaccine’
+
+### Annotation
