@@ -25,14 +25,14 @@ Vaccine
 * [toxoid vaccine](https://github.com/e4ong1031/VO/wiki/toxoid-vaccine)
 * [whole organism vaccine](https://github.com/e4ong1031/VO/wiki/whole-organism-vaccine)
 >
-* cocktail vaccine
-* combination vaccine
-* prime-boost vaccine
+* [cocktail vaccine](https://github.com/e4ong1031/VO/wiki/cocktail-vaccine)
+* [combination vaccine](https://github.com/e4ong1031/VO/wiki/combination-vaccine)
+* [prime-boost vaccine](https://github.com/e4ong1031/VO/wiki/prime-boost-vaccine)
 >
-* licensed vaccine
-* research vaccine
-* trial vaccine
+* [licensed vaccine](https://github.com/e4ong1031/VO/wiki/licensed-vaccine)
+* [research vaccine](https://github.com/e4ong1031/VO/wiki/research-vaccine)
+* [trial vaccine](https://github.com/e4ong1031/VO/wiki/trial-vaccine)
 >
-* veterinary vaccine
-* human vaccine
+* [veterinary vaccine](https://github.com/e4ong1031/VO/wiki/veterinary-vaccine)
+* [human vaccine](https://github.com/e4ong1031/VO/wiki/human-vaccine)
 
