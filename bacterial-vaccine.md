@@ -1,4 +1,4 @@
-### EquivalentTo: 
+### EquivalentTo
 * ‘vaccine’ and (_vaccine_immunization_against_microbe_ **some** ‘Bacteria’)
 
 ### SubClassOf
