@@ -1,5 +1,3 @@
-### Editing VO
-
 Start from a local copy of the `master` branch of the VO repository. Make sure your local copy is up-to-date. Make your changes on a new branch. 
 
 When you're ready, push your branch to the VO repository and make a Pull Request (PR) on the GitHub website. The PR will be tested, discussed, adjusted if necessary, then merged. 
