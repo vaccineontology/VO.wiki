@@ -10,7 +10,7 @@ Here are the steps with their CLI commands.
 4. make your changes in the templates and run make commands
 5. `git status` and `git diff` inspect your changes
 7. `git add --update src/` add all updated files in the `src/` directory to staging
-8. `git commit --message "Description, issue #123"` commit staged changes with a message; it's good to include an issue number
+8. `git commit -m "Description, issue #123"` commit staged changes with a message; it's good to include an issue number
 9. `git push --set-upstream origin your-branch-name` push your commit to GitHub
 10. open <https://github.com/vaccineontology/VO> in your browser and click the "Make Pull Request" button
 11. It's good to assign a VO developer to review the changes.
