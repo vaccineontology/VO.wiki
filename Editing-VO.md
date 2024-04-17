@@ -9,7 +9,7 @@ Here are the steps with their CLI commands.
 3. `git checkout -b your-branch-name` create a new branch named for the change you're making
 4. make your changes in branch
 5. `git status` and `git diff` inspect your changes
-7. `git add --update src/` add all updated files in the `src/` directory to staging
+7. `git add --update` add all updated files to stage or using `git add your-changed-file` to stage a specific file
 8. `git commit -m "Description, issue #123"` commit staged changes with a message; it's good to include an issue number
 9. `git push --set-upstream origin your-branch-name` push your commit to GitHub
 10. open <https://github.com/vaccineontology/VO> in your browser and click the "Make Pull Request" button
