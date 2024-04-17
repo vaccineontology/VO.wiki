@@ -7,7 +7,7 @@ Here are the steps with their CLI commands.
 1. `git fetch` make sure your local copy is up-to-date
 2. `git checkout master` start on the `master` branch
 3. `git checkout -b your-branch-name` create a new branch named for the change you're making
-4. make your changes in the templates and run make commands
+4. make your changes in branch
 5. `git status` and `git diff` inspect your changes
 7. `git add --update src/` add all updated files in the `src/` directory to staging
 8. `git commit -m "Description, issue #123"` commit staged changes with a message; it's good to include an issue number
