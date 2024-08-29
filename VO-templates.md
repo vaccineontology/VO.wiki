@@ -39,7 +39,7 @@ The template contains all vaccine object properties.
 The template contains all vaccine component.
 
 13. [vo_CVX_code.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/vo_CVX_code.csv)
-The template contains all vaccine component.
+The template contains specific annotation relates to CVX code terms in VO.
 
 14. [vo_FDA.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/vo_FDA.csv)
 The template contains specific annotation relates to FDA terms in VO.
