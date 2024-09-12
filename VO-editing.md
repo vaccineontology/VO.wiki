@@ -59,13 +59,23 @@ The Robot template command is used to convert the templates into the OWL files u
 
 The commands have been added in the [Makefile](https://github.com/vaccineontology/VO/blob/master/Makefile). To generate the modules, please run following commands.
 
+> Regenerate the module OWL files if their corresponding templates were updated.
+    
     make modules
 
-Regenerate the module OWL files if their corresponding templates were updated.
+> Regenerate all module OWL files.
 
     make -B modules
 
-Regenerate all module OWL files.
+> To generate OWL file for one specific template, replace [filename] with the correct name
+
+    robot merge \
+     --input src/VO.owl \
+     template \
+     --template src/templates/[filename].csv \
+     --prefix "VO: http://purl.obolibrary.org/obo/VO_" \
+     --ontology-iri "http://purl.obolibrary.org/obo/vo/dev/[filename].owl" \
+     --output src/modules/[filename].owl
 
 Note: Run ROBOT required Java 1.9.
 
@@ -75,12 +85,14 @@ VO used the import strategy to reuse the terms in the external resources. The [O
 
 [The Ontofox input files](https://github.com/vaccineontology/VO/tree/master/src/Ontofox_input) are used for retrieving the ontology terms from one external ontology.
 
-The [Makefile](https://github.com/Occupation-Ontology/OccO/blob/main/Makefile) also included the commands to run Ontofox.
+The [Makefile](https://github.com/vaccineontology/VO/blob/master/Makefile) also included the commands to run Ontofox.
+
+
+> Rerun Ontofox to retrieve the ontology terms if the corresponding ontoFox input files were changed.
 
     make imports
 
-Rerun Ontofox to retrieve the ontology terms if the corresponding ontoFox input files were changed.
+> Rerun Ontofox to retrieve all the ontology terms from all used external ontologies.
 
     make -B imports
 
-Rerun Ontofox to retrieve all the ontology terms from all used external ontologies.
