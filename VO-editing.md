@@ -82,7 +82,7 @@ The commands have been added in the [Makefile](https://github.com/vaccineontolog
 
 Note: Run ROBOT required Java 1.9.
 
-## VO imports
+# VO imports
 
 VO used the import strategy to reuse the terms in the external resources. The [Onofox](https://ontofox.hegroup.org/) is used to import the terms from external ontologies that are stored in the [Ontobee](https://ontobee.org/) server.
 
