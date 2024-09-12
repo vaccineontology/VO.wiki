@@ -4,4 +4,4 @@ VO highly recommended to use pull request to make edits on VO. [Here](https://gi
 
 The VO design patterns are documented [here](https://github.com/e4ong1031/VO/wiki/VO-Design-Pattern).
 
-The VO editing are documented [here](https://github.com/vaccineontology/VO/wiki/VO-templates).
+The VO editing are documented [here](https://github.com/vaccineontology/VO/wiki/VO-editing).
