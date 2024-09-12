@@ -53,7 +53,7 @@ The template contains specific annotation relates to RxNorm terms in VO.
 The template contains VO annotation properties
 
 ## VO modules
-We have VO [modules](https://github.com/vaccineontology/VO/tree/master/src/modules) to represent the VO [templates](https://github.com/vaccineontology/VO/tree/master/src/templates) in OWL files form.
+The main VO.owl merges various [modules](https://github.com/vaccineontology/VO/tree/master/src/modules) combined. We have VO [modules](https://github.com/vaccineontology/VO/tree/master/src/modules) to represent the VO [templates](https://github.com/vaccineontology/VO/tree/master/src/templates) in OWL files form. 
 
 The Robot template command is used to convert the templates into the OWL files under the [modules](https://github.com/vaccineontology/VO/tree/master/src/modules) directory.
 
