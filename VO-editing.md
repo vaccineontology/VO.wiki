@@ -56,7 +56,7 @@ The template contains VO annotation properties
 The main VO.owl merges various [modules](https://github.com/vaccineontology/VO/tree/master/src/modules) combined. We have VO [modules](https://github.com/vaccineontology/VO/tree/master/src/modules) to represent the VO [templates](https://github.com/vaccineontology/VO/tree/master/src/templates) in OWL files form. 
 
 
-###instruction to make VO modules
+### instruction to make VO modules
 
 The Robot template command is used to convert the templates into the OWL files under the [modules](https://github.com/vaccineontology/VO/tree/master/src/modules) directory.
 
@@ -90,7 +90,7 @@ VO used the import strategy to reuse the terms in the external resources. The [O
 
 The [Makefile](https://github.com/vaccineontology/VO/blob/master/Makefile) also included the commands to run Ontofox.
 
-###instruction to make VO imports
+### instruction to make VO imports
 
 > Rerun Ontofox to retrieve the ontology terms if the corresponding ontoFox input files were changed.
 
