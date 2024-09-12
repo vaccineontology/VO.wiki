@@ -1,4 +1,4 @@
-# VO templates
+## VO templates
 
 The Vaccine Ontology (VO) is developed fully in modules using Robot template feature.
 
@@ -52,3 +52,35 @@ The template contains specific annotation relates to RxNorm terms in VO.
 16. [vo_annotationProp.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/vo_annotationProp.csv)
 The template contains VO annotation properties
 
+## VO modules
+We have VO [modules](https://github.com/vaccineontology/VO/tree/master/src/modules) to represent the VO [templates](https://github.com/vaccineontology/VO/tree/master/src/templates) in OWL files form.
+
+The Robot template command is used to convert the templates into the OWL files under the [modules](https://github.com/vaccineontology/VO/tree/master/src/modules) directory.
+
+The commands have been added in the [Makefile](https://github.com/vaccineontology/VO/blob/master/Makefile). To generate the modules, please run following commands.
+
+    make modules
+
+Regenerate the module OWL files if their corresponding templates were updated.
+
+    make -B modules
+
+Regenerate all module OWL files.
+
+Note: Run ROBOT required Java 1.9.
+
+## VO imports
+
+VO used the import strategy to reuse the terms in the external resources. The [Onofox](https://ontofox.hegroup.org/) is used to import the terms from external ontologies that are stored in the [Ontobee](https://ontobee.org/) server.
+
+[The Ontofox input files](https://github.com/vaccineontology/VO/tree/master/src/Ontofox_input) are used for retrieving the ontology terms from one external ontology.
+
+The [Makefile](https://github.com/Occupation-Ontology/OccO/blob/main/Makefile) also included the commands to run Ontofox.
+
+    make imports
+
+Rerun Ontofox to retrieve the ontology terms if the corresponding ontoFox input files were changed.
+
+    make -B imports
+
+Rerun Ontofox to retrieve all the ontology terms from all used external ontologies.
