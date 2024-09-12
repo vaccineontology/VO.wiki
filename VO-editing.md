@@ -96,3 +96,4 @@ The [Makefile](https://github.com/vaccineontology/VO/blob/master/Makefile) also 
 
     make -B imports
 
+The generated VO imports will show in [imports](https://github.com/vaccineontology/VO/tree/master/src/imports) as different OWL files.
