@@ -1,4 +1,4 @@
-## VO templates
+# VO templates
 
 The Vaccine Ontology (VO) is developed fully in modules using Robot template feature.
 
@@ -52,8 +52,11 @@ The template contains specific annotation relates to RxNorm terms in VO.
 16. [vo_annotationProp.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/vo_annotationProp.csv)
 The template contains VO annotation properties
 
-## VO modules
+# VO modules
 The main VO.owl merges various [modules](https://github.com/vaccineontology/VO/tree/master/src/modules) combined. We have VO [modules](https://github.com/vaccineontology/VO/tree/master/src/modules) to represent the VO [templates](https://github.com/vaccineontology/VO/tree/master/src/templates) in OWL files form. 
+
+
+###instruction to make VO modules
 
 The Robot template command is used to convert the templates into the OWL files under the [modules](https://github.com/vaccineontology/VO/tree/master/src/modules) directory.
 
@@ -87,6 +90,7 @@ VO used the import strategy to reuse the terms in the external resources. The [O
 
 The [Makefile](https://github.com/vaccineontology/VO/blob/master/Makefile) also included the commands to run Ontofox.
 
+###instruction to make VO imports
 
 > Rerun Ontofox to retrieve the ontology terms if the corresponding ontoFox input files were changed.
 
