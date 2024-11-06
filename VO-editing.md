@@ -101,3 +101,26 @@ The [Makefile](https://github.com/vaccineontology/VO/blob/master/Makefile) also 
     make -B imports
 
 The generated VO imports will show in [imports](https://github.com/vaccineontology/VO/tree/master/src/imports) as different OWL files.
+
+# Term Deprecation
+
+1. Move the row of a term for deprecation from the term template file to [obsolete.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/obsolete.csv)
+
+2. Adjust the term information based on the obsolete template header, removed any information not listed in the obsolete template
+  - rename the term label by adding prefix 'obsolete '
+  - indicate the term entity type, such as class, Object property, Annotation property, individual, etc.
+  - add issue tracker link to the column with header 'term tracker item' if available
+  - add 'true' to the column with header 'obsolete' 
+  - add one of following deprecation reason to the column with header 'obsolescence reason' 
+    - [failed exploratory term](https://ontobee.org/ontology/IAO?iri=http://purl.obolibrary.org/obo/IAO_0000103)
+    - [placeholder removed](https://ontobee.org/ontology/IAO?iri=http://purl.obolibrary.org/obo/IAO_0000226)
+    - [term imported](https://ontobee.org/ontology/IAO?iri=http://purl.obolibrary.org/obo/IAO_0000228)
+    - [term split](https://ontobee.org/ontology/IAO?iri=http://purl.obolibrary.org/obo/IAO_0000229)
+    - [terms merged](https://ontobee.org/ontology/IAO?iri=http://purl.obolibrary.org/obo/IAO_0000227)
+    - [out of scope](https://ontobee.org/ontology/IAO?iri=http://purl.obolibrary.org/obo/OMO_0001000)
+  - provide the replacement term ID(s) in the column with header 'replacement term' if deprecated term is replaced by an imported term, merged to another term, or split to more than one terms
+
+3. Regenerate the obsolete module from the template
+   <p><b>Note:</b> If you edit the obsolete.csv using Excel, it will save the obsolete value to 'TRUE' that cannot be converted correctly to boolean value true in OWL file using ROBOT. You need to open the file in a text editor and replace 'TRUE' to 'true' for making correct owl:deprecated value 'true'. Otherwise, it will show value 'false'. </p>
+
+
