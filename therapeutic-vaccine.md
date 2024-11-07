@@ -1,5 +1,0 @@
-### EquivalentTo
-
-### SubClassOf
-
-### Annotation
