@@ -71,7 +71,10 @@ The template contains specific annotation relates to FDA terms in VO.
 15. [vo_RxNorm.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/vo_RxNorm.csv)
 The template contains specific annotation relates to RxNorm terms in VO.
 
-16. [vo_annotationProp.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/vo_annotationProp.csv)
+16. [vo_VIOLIN.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/vo_VIOLIN.csv)
+The template contains specific annotation relates to VIOLIN records.
+
+17. [vo_annotationProp.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/vo_annotationProp.csv)
 The template contains VO annotation properties
 
 # VO modules
