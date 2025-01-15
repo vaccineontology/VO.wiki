@@ -75,7 +75,7 @@ The template contains specific annotation relates to RxNorm terms in VO.
 The template contains VO annotation properties
 
 # VO modules
-The main VO.owl merges various [modules](https://github.com/vaccineontology/VO/tree/master/src/modules) combined. We have VO [modules](https://github.com/vaccineontology/VO/tree/master/src/modules) to represent the VO [templates](https://github.com/vaccineontology/VO/tree/master/src/templates) in OWL files form. 
+The main vo_edit.owl merges various [modules](https://github.com/vaccineontology/VO/tree/master/src/modules) combined. We have VO [modules](https://github.com/vaccineontology/VO/tree/master/src/modules) to represent the VO [templates](https://github.com/vaccineontology/VO/tree/master/src/templates) in OWL files form. 
 
 
 ### instruction to make VO modules
@@ -95,7 +95,7 @@ The commands have been added in the [Makefile](https://github.com/vaccineontolog
 > To generate OWL file for one specific template, replace [filename] with the correct name
 
     robot merge \
-     --input src/VO.owl \
+     --input src/vo_edit.owl \
      template \
      --template src/templates/[filename].csv \
      --prefix "VO: http://purl.obolibrary.org/obo/VO_" \
