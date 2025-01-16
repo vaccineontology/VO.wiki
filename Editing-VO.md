@@ -24,7 +24,7 @@ When that review is complete, the changes (PR) will be merged to the main branch
 
 The Vaccine Ontology (VO) is developed fully in modules using Robot template feature.
 
-VO contains [16 templates](https://github.com/vaccineontology/VO/tree/master/src/templates)
+VO contains [17 templates](https://github.com/vaccineontology/VO/tree/master/src/templates)
 
 1. [data_item.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/data_item.csv)
 This template includes objects related to vaccination parameters, host characteristics, experimental measurements, and various vaccine-related data points.
