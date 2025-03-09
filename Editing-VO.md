@@ -48,7 +48,7 @@ This template contains concepts related to vaccine assays, immunization types, i
 The template contains vaccine related protein.
 
 8. [site.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/site.csv)
-The template contains vaccine immunization site.
+The template contains vaccine administering site.
 
 9. [vaccine.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/vaccine.csv)
 The template contains all vaccine terms and their subClasses with their annotations.
