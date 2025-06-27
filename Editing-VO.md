@@ -24,7 +24,7 @@ When that review is complete, the changes (PR) will be merged to the main branch
 
 The Vaccine Ontology (VO) is developed fully in modules using Robot template feature.
 
-VO contains [17 templates](https://github.com/vaccineontology/VO/tree/master/src/templates)
+VO contains [19 templates](https://github.com/vaccineontology/VO/tree/master/src/templates)
 
 1. [data_item.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/data_item.csv)
 This template includes objects related to vaccination parameters, host characteristics, experimental measurements, and various vaccine-related data points.
@@ -65,16 +65,22 @@ The template contains all vaccine component.
 13. [vo_CVX_code.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/vo_CVX_code.csv)
 The template contains specific annotation relates to CVX code terms in VO.
 
-14. [vo_FDA.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/vo_FDA.csv)
-The template contains specific annotation relates to FDA terms in VO.
+14. [vo_RxNorm.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/vo_RxNorm.csv)
+The template contains specific annotation relates to RxNorm and RxNorm extension vaccines in VO.
 
-15. [vo_RxNorm.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/vo_RxNorm.csv)
-The template contains specific annotation relates to RxNorm terms in VO.
+15. [vo_FDA.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/vo_FDA.csv)
+The template contains specific annotation relates to FDA vaccines in VO.
 
-16. [vo_VIOLIN.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/vo_VIOLIN.csv)
+16. [vo_USDA.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/vo_USDA.csv)
+The template contains specific annotation relates to USDA vaccines in VO.
+
+17. [vo_VAC.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/vo_VAC.csv)
+The template contains specific annotation relates to VAC vaccine adjuvants in VO.
+
+18. [vo_VIOLIN.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/vo_VIOLIN.csv)
 The template contains specific annotation relates to VIOLIN records.
 
-17. [vo_annotationProp.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/vo_annotationProp.csv)
+19. [vo_annotationProp.csv](https://github.com/vaccineontology/VO/blob/master/src/templates/vo_annotationProp.csv)
 The template contains VO annotation properties
 
 # VO modules
